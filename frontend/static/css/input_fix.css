@@ -1,0 +1,28 @@
+/* 채팅 Input창 고정 스타일 - 데스크톱 전용 */
+
+/* Input창 하단 고정 스타일 - 기본 */
+.stChatInput, 
+div[Data-testid="stChatInput"] {
+    position: Fixed !important;
+    bottom: 20px !important;
+    left: calc(22% + 10px) !important; /* Sidebar 고려 (펼친 Status) */
+    width: 56% !important;
+    max-width: 56% !important;
+    z-index: 999 !important;
+    background-color: transparent !important;
+}
+
+/* Sidebar 접힌 Status 선택자 (Streamlit 네이티브) */
+section[Data-testid="stSidebar"][aria-expanded="false"] ~ div div[Data-testid="stChatInput"],
+section[Data-testid="stSidebar"][aria-expanded="false"] ~ main div[Data-testid="stChatInput"],
+[Data-testid="stSidebarCollapsed"] ~ div div[Data-testid="stChatInput"],
+[Data-testid="collapsedControl"] ~ div div[Data-testid="stChatInput"] {
+    left: 60px !important;
+    width: 64% !important;
+    max-width: 64% !important;
+}
+
+/* 채팅 영역 하단 여백 - Input창을 위한 공간 확보 */
+.chat-Messages-container {
+    padding-bottom: 90px;
+}

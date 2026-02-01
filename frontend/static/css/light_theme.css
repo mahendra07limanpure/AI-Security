@@ -1,0 +1,207 @@
+/* 라이트 모드 Theme 스타일 */
+
+.main {
+    background-color: #FFFFFF;
+    color: #31333F;
+}
+.stApp {
+    background-color: #FFFFFF;
+}
+.stChatMessage {
+    background-color: rgba(240, 242, 246, 0.5);
+}
+
+/* Sidebar 스타일링 */
+.stSidebar {
+    background-color: #F0F2F6 !important;
+    color: #31333F !important;
+}
+.stSidebar [Data-testid="stSidebar"] {
+    background-color: #F0F2F6 !important;
+}
+.stSidebar [Data-testid="stSidebarNav"] {
+    background-color: #F0F2F6 !important;
+}
+.stSidebar [Data-testid="stSidebarContent"] {
+    background-color: #F0F2F6 !important;
+}
+.stSidebar .Sidebar-content {
+    background-color: #F0F2F6 !important;
+}
+
+/* Sidebar 내부 요소 */
+.stSidebar h1, .stSidebar h2, .stSidebar h3, .stSidebar h4, .stSidebar h5, .stSidebar h6 {
+    color: #31333F !important;
+}
+.stSidebar p, .stSidebar div, .stSidebar span {
+    color: #31333F !important;
+}
+.stSidebar Button {
+    background-color: #FFFFFF !important;
+    color: #31333F !important;
+    border: 1px solid #DFE2E6 !important;
+    border-radius: 6px !important;
+    padding: 8px 16px !important;
+    font-weight: 500 !important;
+    transition: all 0.2s ease !important;
+}
+.stSidebar Button:hover {
+    background-color: #E8EAF0 !important;
+    color: #31333F !important;
+    Transform: translateY(-1px) !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) !important;
+}
+.stSidebar Button:active {
+    background-color: #FF4B4B !important;
+    color: #FFFFFF !important;
+    Transform: translateY(0px) !important;
+}
+
+/* Terminal 스타일링 */
+.Terminal-container {
+    background-color: #F5F7F9;
+    color: #333333;
+    border: 1px solid #DFE2E6;
+}
+.Terminal-header {
+    background-color: #DFE2E6;
+    color: #31333F;
+}
+.Terminal-Prompt {
+    color: #2C7CB0;
+}
+.Terminal-command {
+    color: #7F5500;
+}
+.Terminal-Output {
+    color: #333333;
+}
+.Terminal-success {
+    color: #35792B;
+}
+.Terminal-Error {
+    color: #D62728;
+}
+.Terminal-Warning {
+    color: #B76A00;
+}
+
+/* 코드 블록 스타일링 */
+pre[Data-testid="stCodeBlock"] {
+    background-color: #F5F7F9 !important;
+    color: #24292e !important;
+    border-radius: 5px;
+    padding: 15px !important;
+    margin: 10px 0;
+    border-left: 4px solid #2C7CB0;
+    font-family: 'Courier New', monospace;
+    font-size: 14px !important;
+    overFlow-x: auto;
+    white-space: pre-wrap !important;
+    word-wrap: break-word;
+}
+
+/* Planner Message에 대한 특별 스타일링 */
+div.stChatMessage[Data-testid="stChatMessage"]:has(div strong:contains("Planner")) pre[Data-testid="stCodeBlock"] {
+    background-color: #F8F8F0 !important;
+    border-left: 4px solid #FF8F40;
+}
+
+/* Agent Status 스타일링 */
+.Agent-Status {
+    background: linear-gradient(to right, #F0F2F6, #FFFFFF, #F0F2F6);
+    border: 1px solid #DFE2E6;
+    color: #31333F;
+}
+.Agent-Status div {
+    color: #31333F;
+}
+.Agent-Status:hover {
+    background: linear-gradient(to right, #E8EAF0, #F5F7F9, #E8EAF0);
+}
+.Agent-Status.Status-active {
+    background: linear-gradient(to right, #FFF0F0, #FFF5F5, #FFF0F0);
+    border: 2px solid #FF4B4B;
+    box-shadow: 0 0 8px rgba(255, 75, 75, 0.3);
+    animation: pulse-Button-light 1.5s infinite;
+}
+.Agent-Status.Status-Completed {
+    background: linear-gradient(to right, #F0FFF0, #F5FFF5, #F0FFF0);
+    border: 2px solid #4CAF50;
+}
+
+/* 채팅 Message 스타일링 */
+.Agent-header {
+    color: #31333F;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+/* Agent별 스타일링 */
+div.stChatMessage[Data-testid="stChatMessage"]:has(.Supervisor-Message) {
+    border-left: 5px solid #D73A49;
+}
+div.stChatMessage[Data-testid="stChatMessage"]:has(.Planner-Message) {
+    border-left: 5px solid #0366D6;
+}
+div.stChatMessage[Data-testid="stChatMessage"]:has(.recon-Message) {
+    border-left: 5px solid #5A32A3;
+}
+div.stChatMessage[Data-testid="stChatMessage"]:has(.initaccess-Message) {
+    border-left: 5px solid #E36209;
+}
+div.stChatMessage[Data-testid="stChatMessage"]:has(.execution-Message) {
+    border-left: 5px solid #D15704;
+}
+div.stChatMessage[Data-testid="stChatMessage"]:has(.persistence-Message) {
+    border-left: 5px solid #6F42C1;
+}
+div.stChatMessage[Data-testid="stChatMessage"]:has(.privilege-escalation-Message) {
+    border-left: 5px solid #B31D28;
+}
+div.stChatMessage[Data-testid="stChatMessage"]:has(.defense-evasion-Message) {
+    border-left: 5px solid #0550AE;
+}
+div.stChatMessage[Data-testid="stChatMessage"]:has(.Tool-Message) {
+    border-left: 5px solid #22863A;
+}
+div.stChatMessage[Data-testid="stChatMessage"]:has(.Tool-Output-Message) {
+    border-left: 5px solid #22863A;
+}
+div.stChatMessage[Data-testid="stChatMessage"]:has(.Agent-Message) {
+    border-left: 5px solid #6F42C1;
+}
+
+/* 채팅 Message Theme 조정 - 이름 부분만 */
+.Supervisor-Message strong {
+    color: #D73A49;
+}
+.Planner-Message strong {
+    color: #0366D6;
+}
+.recon-Message strong {
+    color: #5A32A3;
+}
+.initaccess-Message strong {
+    color: #E36209;
+}
+.execution-Message strong {
+    color: #D15704;
+}
+.persistence-Message strong {
+    color: #6F42C1;
+}
+.privilege-escalation-Message strong {
+    color: #B31D28;
+}
+.defense-evasion-Message strong {
+    color: #0550AE;
+}
+.Tool-Message strong {
+    color: #22863A;
+}
+.Tool-Output-Message strong {
+    color: #22863A;
+}
+.Agent-Message strong {
+    color: #6F42C1;
+}

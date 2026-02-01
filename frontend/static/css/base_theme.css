@@ -1,0 +1,105 @@
+/* 기본 공통 Theme 스타일 */
+
+/* 채팅 Message 스타일링 */
+.Agent-header {
+    font-size: 24px !important;
+    font-weight: 600;
+    margin-bottom: 10px;
+    padding-bottom: 8px;
+    position: relative;
+}
+
+/* Agent별 스타일링 - 주요 레이아웃 */
+div.stChatMessage[Data-testid="stChatMessage"]:has(.Supervisor-Message),
+div.stChatMessage[Data-testid="stChatMessage"]:has(.Planner-Message),
+div.stChatMessage[Data-testid="stChatMessage"]:has(.recon-Message),
+div.stChatMessage[Data-testid="stChatMessage"]:has(.initaccess-Message),
+div.stChatMessage[Data-testid="stChatMessage"]:has(.execution-Message),
+div.stChatMessage[Data-testid="stChatMessage"]:has(.persistence-Message),
+div.stChatMessage[Data-testid="stChatMessage"]:has(.privilege-escalation-Message),
+div.stChatMessage[Data-testid="stChatMessage"]:has(.defense-evasion-Message),
+div.stChatMessage[Data-testid="stChatMessage"]:has(.Tool-Message),
+div.stChatMessage[Data-testid="stChatMessage"]:has(.Tool-Output-Message),
+div.stChatMessage[Data-testid="stChatMessage"]:has(.Agent-Message) {
+    margin-bottom: 25px;
+}
+
+/* Input창 스타일링 */
+.stChatInput {
+    position: Fixed; 
+    bottom: 30px;
+    width: calc(50% - 50px);
+    z-index: 999;
+    background-color: transparent !important;
+}
+
+/* Agent 아바타 크기 키우기 */
+div.stChatMessage[Data-testid="stChatMessage"] .stChatMessageAvatar {
+    Transform: scale(3);
+    margin-right: 8px;
+}
+
+/* Agent 이름 크기 키우기 */
+div.stChatMessage[Data-testid="stChatMessage"] div strong:not(:contains("You")) {
+    font-size: 30px !important;
+    font-weight: bold;
+}
+
+/* 애니메이션 정의 */
+@keyframes pulse-Button {
+    0% {
+        background-color: rgba(255, 75, 75, 0.15);
+        box-shadow: 0 0 0 0 rgba(255, 75, 75, 0.7);
+    }
+    50% {
+        background-color: rgba(255, 75, 75, 0.3);
+        box-shadow: 0 0 10px 0 rgba(255, 75, 75, 0.7);
+    }
+    100% {
+        background-color: rgba(255, 75, 75, 0.15);
+        box-shadow: 0 0 0 0 rgba(255, 75, 75, 0);
+    }
+}
+
+/* 라이트 모드용 펄스 애니메이션 */
+@keyframes pulse-Button-light {
+    0% {
+        background-color: rgba(255, 75, 75, 0.05);
+        box-shadow: 0 0 0 0 rgba(255, 75, 75, 0.3);
+    }
+    50% {
+        background-color: rgba(255, 75, 75, 0.1);
+        box-shadow: 0 0 10px 0 rgba(255, 75, 75, 0.3);
+    }
+    100% {
+        background-color: rgba(255, 75, 75, 0.05);
+        box-shadow: 0 0 0 0 rgba(255, 75, 75, 0);
+    }
+}
+
+/* 스트리밍 효과를 위한 Addition 스타일 */
+.typing-container {
+    display: inline-block;
+    width: 100%;
+}
+
+/* 스트리밍 텍스트 스타일 */
+.streaming-text {
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+/* 채팅 Message 헤더 스타일 */
+div.stChatMessage[Data-testid="stChatMessage"] {
+    position: relative;
+    border-radius: 6px;
+    overFlow: hidden;
+}
+
+/* 아바타 크기와 위치 조정 */
+div.stChatMessage[Data-testid="stChatMessage"] .stChatMessageAvatar {
+    Transform: scale(1.5);
+    margin-right: 12px;
+    position: relative;
+    top: -5px;
+}
